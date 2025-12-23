@@ -1,0 +1,75 @@
+.eventListContainer {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.eventListHeader {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.eventCount {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.eventList {
+  min-height: 600px;
+}
+
+.eventListFooter {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.eventListEnd {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.eventListError,
+.eventListEmpty {
+  background: var(--card-bg);
+  border-radius: 12px;
+  padding: 48px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.errorMessage,
+.emptyMessage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.errorIcon,
+.emptyIcon {
+  font-size: 48px;
+}
+
+.errorMessage {
+  color: var(--error-color);
+}
+
+@media (max-width: 768px) {
+  .eventList {
+    min-height: 400px;
+  }
+
+  .eventListContainer {
+    padding: 16px;
+  }
+}
